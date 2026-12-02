@@ -12,9 +12,14 @@ editor_options:
 knitr::opts_chunk$set(echo = TRUE)
 ```
 
-test
+## Set-up
+```{r load-library}
+source("scripts/00_define_params.R")
 
-# once
-test2
+```
 
-## subheader
+## Figure 1
+```{r create-figure}
+source("scripts/02_figure_1.R")
+fig_1
+```
