@@ -1,0 +1,20 @@
+---
+title: "README"
+output:
+  md_document:
+    variant: gfm
+editor_options: 
+  markdown: 
+    wrap: sentence
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+test
+
+# once
+test2
+
+## subheader
